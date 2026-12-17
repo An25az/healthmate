@@ -2,6 +2,8 @@
 
 HealthMate is an Android app for tracking daily health goals: activity, meals, sleep, water and body metrics. It's written in **Kotlin** with **Firebase Authentication** and the **Firebase Realtime Database**, across about 30 screens.
 
+**Team project** by Muhammad Anas, Ali Khan and Haider Rizvi.
+
 ## Features
 
 - **Onboarding and accounts:** get-started flow, sign up and log in with email and password (Firebase Auth), and profile completion (height, weight, BMI)
@@ -37,4 +39,4 @@ These are the app's source files, not a complete Android Studio project, so ther
 **Stack:** pandas · scikit-learn · SHAP · Hugging Face Transformers · docx2txt. Before running it, update the hard-coded input and output paths in `main()`.
 
 ---
-University mobile app development project.
+University mobile app development project, built by a team of three: Muhammad Anas, Ali Khan and Haider Rizvi.
