@@ -1,0 +1,2 @@
+android/kotlin/*.kt linguist-language=Kotlin linguist-detectable=true
+android/layouts/*.xml linguist-detectable=false
