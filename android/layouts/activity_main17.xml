@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <!-- ScrollView for Vertical Scrolling -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Top Layout with Back Arrow, Activity Tracker Title, and Dot Image -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/backarrow"
+                    android:layout_width="70dp"
+                    android:layout_height="70dp"
+                    android:clickable="true"
+                    android:src="@drawable/backarrow" />
+
+                <TextView
+                    android:id="@+id/activitytrackertextView"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:text="Activity Tracker"
+                    android:textAlignment="center"
+                    android:textColor="#d4a0ee"
+                    android:textSize="25sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/dotimage"
+                    android:layout_width="70dp"
+                    android:layout_height="70dp"
+                    android:src="@drawable/dots" />
+            </LinearLayout>
+
+            <!-- Today Target Image with Overlaid TextViews -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="170dp"
+                android:layout_marginTop="20dp"
+                android:layout_gravity="center">
+
+                <!-- Background Image -->
+                <ImageView
+                    android:id="@+id/todaytargetimage"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/todaytargetimage" />
+
+                <!-- Water Intake Text -->
+                <TextView
+                    android:id="@+id/waterIntakeText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="70dp"
+                    android:layout_marginTop="85dp"
+                    android:text=""
+                    android:textColor="#d4a0ee"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <!-- Foot Steps Text -->
+                <TextView
+                    android:id="@+id/footStepsText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="end"
+                    android:layout_marginEnd="45dp"
+                    android:layout_marginTop="85dp"
+                    android:text=""
+                    android:textColor="#d4a0ee"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </FrameLayout>
+
+            <!-- Activity Progress Title -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start"
+                android:layout_marginTop="20dp">
+
+                <TextView
+                    android:id="@+id/activityprogresstextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Activity Progress"
+                    android:textAlignment="center"
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Activity Progress Image -->
+            <ImageView
+                android:id="@+id/activitprogressimage"
+                android:layout_width="369dp"
+                android:layout_height="171dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:src="@drawable/activityprogress" />
+
+            <!-- Latest Activity Title -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start"
+                android:layout_marginTop="20dp">
+
+                <TextView
+                    android:id="@+id/latestactivitytextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Latest Activity"
+                    android:textAlignment="center"
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- ScrollView for Latest Activities -->
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- First Latest Activity Row -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="10dp">
+
+                        <ImageView
+                            android:id="@+id/femalelogo1"
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:src="@drawable/latestactivity1" />
+
+                        <TextView
+                            android:id="@+id/latestactivity1textView"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="20dp"
+                            android:text=""
+                            android:textAlignment="center"
+                            android:textColor="#b7b0b1"
+                            android:textSize="18sp" />
+
+                        <!-- ButtonLatestActivity Image -->
+                        <ImageView
+                            android:id="@+id/buttonlatestactivity1"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginStart="10dp"
+                            android:src="@drawable/buttonlatestactivity" />
+                    </LinearLayout>
+
+                    <!-- Second Latest Activity Row -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="10dp">
+
+                        <ImageView
+                            android:id="@+id/femalelogo2"
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:src="@drawable/latestactivity2" />
+
+                        <TextView
+                            android:id="@+id/latestactivity2textView"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="20dp"
+                            android:text=""
+                            android:textAlignment="center"
+                            android:textColor="#b7b0b1"
+                            android:textSize="18sp" />
+
+                        <!-- ButtonLatestActivity Image -->
+                        <ImageView
+                            android:id="@+id/buttonlatestactivity2"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginStart="10dp"
+                            android:src="@drawable/buttonlatestactivity" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </ScrollView>
+
+            <!-- Buttons for Meal and Sleep Schedule -->
+            <Button
+                android:id="@+id/checkmealplannerButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:backgroundTint="#95adfd"
+                android:text="Check Meal Planner"
+                android:textColor="@android:color/white" />
+
+            <Button
+                android:id="@+id/checkmealscheduleButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:backgroundTint="#95adfd"
+                android:text="Check Meal Schedule"
+                android:textColor="@android:color/white" />
+
+            <Button
+                android:id="@+id/checksleepscheduleButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:backgroundTint="#95adfd"
+                android:text="Check Sleep Schedule"
+                android:textColor="@android:color/white" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Footer Section with Logos -->
+    <LinearLayout
+        android:id="@+id/footer_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:id="@+id/homelogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/homelogo" />
+
+        <ImageView
+            android:id="@+id/activitylogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/activitylogo" />
+
+        <ImageView
+            android:id="@+id/cameralogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/cameralogo" />
+
+        <ImageView
+            android:id="@+id/profilelogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/profilelogo" />
+    </LinearLayout>
+
+</LinearLayout>

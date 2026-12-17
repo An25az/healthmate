@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="16dp"
+    tools:context=".MainActivity19">
+
+    <!-- ScrollView for Vertical Scrolling -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Header Layout -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/backarrow"
+                    android:layout_width="70dp"
+                    android:layout_height="70dp"
+                    android:src="@drawable/backarrow"
+                    android:layout_marginTop="16dp"/>
+
+                <TextView
+                    android:id="@+id/mealplannertextView"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Meal Planner"
+                    android:textAlignment="center"
+                    android:textColor="#d4a0ee"
+                    android:textSize="25sp"
+                    android:textStyle="bold"/>
+
+                <ImageView
+                    android:id="@+id/dotimage"
+                    android:layout_width="70dp"
+                    android:layout_height="70dp"
+                    android:src="@drawable/dots"
+                    android:layout_marginTop="16dp"/>
+            </LinearLayout>
+
+            <!-- Remaining content -->
+            <ImageView
+                android:id="@+id/mealplannerchart"
+                android:layout_width="380dp"
+                android:layout_height="170dp"
+                android:src="@drawable/mealplannerchart"
+                android:layout_marginTop="16dp"/>
+
+            <ImageView
+                android:id="@+id/dailymealschedule"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:src="@drawable/dailymealschedule"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/todaymealtextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Today Meals"
+                android:textAlignment="textStart"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_gravity="start"/>
+
+            <ImageView
+                android:id="@+id/todaymealimage"
+                android:layout_width="match_parent"
+                android:layout_height="138dp"
+                android:src="@drawable/todaymealimage"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/findsomethingtoeat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Find Something to Eat"
+                android:textAlignment="textStart"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_gravity="start"/>
+
+            <!-- HorizontalScrollView for findsomethingtoeat images -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/findsomethingtoeatimage1"
+                        android:layout_width="150dp"
+                        android:layout_height="138dp"
+                        android:clickable="true"
+                        android:src="@drawable/findsomethingtoeat1"
+                        android:layout_marginEnd="16dp"/>
+
+                    <ImageView
+                        android:id="@+id/findsomethingtoeatimage2"
+                        android:layout_width="150dp"
+                        android:layout_height="136dp"
+                        android:src="@drawable/findsomethingtoeat2"/>
+
+                    <ImageView
+                        android:id="@+id/findsomethingtoeatimage3"
+                        android:layout_width="150dp"
+                        android:layout_height="138dp"
+                        android:src="@drawable/findsomethingtoeat3"/>
+
+                </LinearLayout>
+
+            </HorizontalScrollView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Footer Section with Navigation Logos -->
+    <LinearLayout
+        android:id="@+id/footer_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:id="@+id/homelogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/homelogo" />
+
+        <ImageView
+            android:id="@+id/activitylogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/activitylogo" />
+
+        <ImageView
+            android:id="@+id/cameralogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/cameralogo" />
+
+        <ImageView
+            android:id="@+id/profilelogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/profilelogo" />
+    </LinearLayout>
+
+</LinearLayout>

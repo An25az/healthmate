@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    tools:context=".MainActivity22">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Header Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/backarrow"
+                    android:layout_width="70dp"
+                    android:layout_height="70dp"
+                    android:src="@drawable/backarrow" />
+
+                <TextView
+                    android:id="@+id/sleeptrackertextView"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Sleep Tracker"
+                    android:textAlignment="center"
+                    android:textColor="#d4a0ee"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+
+                <ImageView
+                    android:id="@+id/dotimage"
+                    android:layout_width="70dp"
+                    android:layout_height="70dp"
+                    android:src="@drawable/dots" />
+            </LinearLayout>
+
+            <!-- Sleep Tracker Image -->
+            <ImageView
+                android:id="@+id/sleeptracker"
+                android:layout_width="370dp"
+                android:layout_height="160dp"
+                android:src="@drawable/sleeptracker"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp" />
+
+            <!-- Last Night Sleep Image -->
+            <ImageView
+                android:id="@+id/lastnightsleep"
+                android:layout_width="220dp"
+                android:layout_height="140dp"
+                android:src="@drawable/lastnightsleep"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp" />
+
+            <!-- Today's Schedule Section -->
+            <TextView
+                android:id="@+id/todayscheduletextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Today's Schedule"
+                android:textAlignment="center"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_gravity="center"
+                android:layout_marginTop="32dp" />
+
+            <!-- Today's Schedule Images -->
+            <ImageView
+                android:id="@+id/todayschedule1"
+                android:layout_width="380dp"
+                android:layout_height="104dp"
+                android:src="@drawable/todayschedule1"
+                android:layout_gravity="center"
+                android:layout_marginTop="8dp" />
+
+            <ImageView
+                android:id="@+id/todayschedule2"
+                android:layout_width="380dp"
+                android:layout_height="104dp"
+                android:src="@drawable/todayschedule2"
+                android:layout_gravity="center"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Footer Section with Logos -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"> <!-- Optional margin at the bottom -->
+
+        <ImageView
+            android:id="@+id/homelogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/homelogo" />
+
+        <ImageView
+            android:id="@+id/activitylogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/activitylogo" />
+
+        <ImageView
+            android:id="@+id/cameralogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/cameralogo" />
+
+        <ImageView
+            android:id="@+id/profilelogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/profilelogo" />
+    </LinearLayout>
+
+</LinearLayout>

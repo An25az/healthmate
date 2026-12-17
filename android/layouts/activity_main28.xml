@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <!-- Header Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:clickable="true"
+            android:src="@drawable/backarrow"
+            android:layout_marginEnd="20dp" />
+
+        <TextView
+            android:id="@+id/settargettextview"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Set Target"
+            android:textSize="25sp"
+            android:textColor="#d4a0ee"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <ImageView
+            android:id="@+id/dotimage"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/dots" />
+
+    </LinearLayout>
+
+    <!-- Input fields with spacing between them -->
+    <EditText
+        android:id="@+id/waterIntakeEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Water Intake (ml)"
+        android:inputType="number"
+        android:layout_marginBottom="16dp" /> <!-- Spacing between EditTexts -->
+
+    <EditText
+        android:id="@+id/calorieIntakeEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Calorie Intake"
+        android:inputType="number"
+        android:layout_marginBottom="16dp" /> <!-- Spacing between EditTexts -->
+
+    <EditText
+        android:id="@+id/footStepsEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Foot Steps"
+        android:inputType="number"
+        android:layout_marginBottom="16dp" /> <!-- Spacing between EditTexts -->
+
+    <EditText
+        android:id="@+id/workoutTimeEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Workout Time (minutes)"
+        android:inputType="number"
+        android:layout_marginBottom="16dp" /> <!-- Spacing between EditTexts -->
+
+    <EditText
+        android:id="@+id/sleepTimeEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Sleep Time (hours)"
+        android:inputType="number"
+        android:layout_marginBottom="16dp" /> <!-- Spacing between EditTexts -->
+
+    <EditText
+        android:id="@+id/totalMealsEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Total Meals"
+        android:inputType="number"
+        android:layout_marginBottom="16dp" /> <!-- Spacing between EditTexts -->
+
+    <!-- Button -->
+    <Button
+        android:id="@+id/setTargetButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#95adfd"
+        android:text="Set Target"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>

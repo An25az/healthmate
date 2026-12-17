@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#FFFFFF"
+    android:padding="16dp"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".MainActivity7">
+
+    <!-- Logo ImageView -->
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="match_parent"
+        android:layout_height="333dp"
+        android:src="@drawable/intro3logo"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Eat Well Text -->
+    <TextView
+        android:id="@+id/eatwelltextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Eat Well"
+        android:layout_marginTop="30dp"
+        android:textAlignment="center"
+        android:textColor="#b9b0fa"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Introductory text -->
+    <TextView
+        android:id="@+id/intro1textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Let's start a healthy lifestyle with us. HealthMate can determine your diet every day because healthy eating is fun."
+        android:textAlignment="center"
+        android:textColor="#ce99f0"
+        android:textSize="18sp"
+        android:layout_marginTop="20dp"
+        android:lineSpacingExtra="2dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp" />
+
+    <!-- Skip Button Image -->
+    <ImageView
+        android:id="@+id/skip1image"
+        android:clickable="true"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="50dp"
+        android:src="@drawable/skip1"
+        android:layout_gravity="end" /> <!-- aligned to the right side -->
+
+</LinearLayout>

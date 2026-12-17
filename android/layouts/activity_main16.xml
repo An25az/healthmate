@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF"
+    android:gravity="center_horizontal">
+
+    <!-- Back Arrow and Dots Icon at the Top -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal">
+
+        <!-- Back Arrow Image -->
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/backarrow"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="16dp" />
+
+        <!-- Dots Icon Image -->
+        <ImageView
+            android:id="@+id/dotimage"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/dots"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="16dp" />
+    </RelativeLayout>
+
+    <!-- Notifications Title Text -->
+    <TextView
+        android:id="@+id/notificationtextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="0dp"
+        android:text="Notifications"
+        android:textColor="#d4a0ee"
+        android:textSize="25dp"
+        android:textStyle="bold" />
+
+    <!-- Notification 1: Image and Text -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <!-- Notification Image 1 -->
+        <ImageView
+            android:id="@+id/notificationfood1"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/notificationfood1" />
+
+        <!-- Notification Text 1 -->
+        <TextView
+            android:id="@+id/notification1textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Hey, It's time for lunch"
+            android:textColor="#000000"
+            android:textSize="20dp"
+            android:layout_gravity="center_vertical" />
+    </LinearLayout>
+
+    <!-- Notification 2: Image and Text -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <!-- Notification Image 2 -->
+        <ImageView
+            android:id="@+id/notificationfood2"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/notificationfood2" />
+
+        <!-- Notification Text 2 -->
+        <TextView
+            android:id="@+id/notification2textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Don’t miss your workout"
+            android:textColor="#000000"
+            android:textSize="20dp"
+            android:layout_gravity="center_vertical" />
+    </LinearLayout>
+
+    <!-- Notification 3: Image and Text -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <!-- Notification Image 3 -->
+        <ImageView
+            android:id="@+id/notificationfood3"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/notificationfood3" />
+
+        <!-- Notification Text 3 -->
+        <TextView
+            android:id="@+id/notification3textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Added new Meal to breakfast"
+            android:textColor="#000000"
+            android:textSize="20dp"
+            android:layout_gravity="center_vertical" />
+    </LinearLayout>
+
+    <!-- Notification 4: Image and Text -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <!-- Notification Image 4 -->
+        <ImageView
+            android:id="@+id/notificationfood4"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/notificationfood4" />
+
+        <!-- Notification Text 4 -->
+        <TextView
+            android:id="@+id/notification4textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Congratulations, goal accomplished"
+            android:textColor="#000000"
+            android:textSize="20dp"
+            android:layout_gravity="center_vertical" />
+    </LinearLayout>
+
+    <!-- Bottom Divider Line -->
+    <TextView
+        android:id="@+id/endlinetextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="__________________________________________"
+        android:textColor="#b7b0b1"
+        android:textSize="20dp"
+        android:layout_marginTop="40dp"
+        android:gravity="center_horizontal" />
+
+</LinearLayout>

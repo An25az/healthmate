@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- ScrollView for Vertical Scrolling -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"> <!-- Fill available space -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Top Layout containing Welcome Back Text and Notification Icon -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start">
+
+                <!-- Welcome Back TextView -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/topwelcometextView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:text="Welcome Back,"
+                        android:layout_marginTop="10dp"
+                        android:textColor="#b7b0b1"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <!-- Name TextView -->
+                    <TextView
+                        android:id="@+id/nametextView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:textColor="#d4a0ee"
+                        android:textSize="25sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="12dp" />
+                </LinearLayout>
+
+                <!-- Notification ImageView aligned to the right -->
+                <ImageView
+                    android:id="@+id/notificationlogo"
+                    android:layout_width="70dp"
+                    android:layout_height="70dp"
+                    android:src="@drawable/notificationlogo"
+                    android:layout_gravity="end"
+                    android:clickable="true"
+                    android:layout_marginTop="10dp" />
+            </FrameLayout>
+
+            <!-- BMI Section with Image and Text Overlaid -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp">
+
+                <!-- BMI ImageView -->
+                <ImageView
+                    android:id="@+id/bmiimage"
+                    android:layout_width="match_parent"
+                    android:layout_height="145dp"
+                    android:src="@drawable/bmilogo"
+                    android:layout_marginTop="20dp" />
+
+                <!-- BMI TextView Overlaid on ImageView -->
+                <TextView
+                    android:id="@+id/bmiTextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textAlignment="center"
+                    android:textColor="#d4a0ee"
+                    android:textSize="20sp"
+                    android:layout_marginStart="55dp"
+                    android:layout_gravity="center"
+                    android:textStyle="bold"
+                    android:layout_marginTop="0dp"/>
+            </FrameLayout>
+
+            <!-- Today Target ImageView -->
+            <ImageView
+                android:id="@+id/todaytargetimage"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:src="@drawable/todaytarget"
+                android:layout_marginTop="20dp" />
+
+            <!-- Activity Status Layout -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start"
+                android:layout_marginTop="40dp">
+
+                <!-- Activity Status TextView -->
+                <TextView
+                    android:id="@+id/activitystatustextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Activity Status"
+                    android:textAlignment="center"
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <!-- Track Your Activity TextView -->
+                <TextView
+                    android:id="@+id/seedetailstextview"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="170dp"
+                    android:clickable="true"
+                    android:text="See Details"
+                    android:textColor="#b7b0b1"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <!-- FrameLayout containing ImageView and TextView for Heart Rate -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="162dp"
+                android:layout_marginTop="20dp">
+
+                <!-- Heart Rate ImageView -->
+                <ImageView
+                    android:id="@+id/heartrateimage"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/heartrate"
+                    android:scaleType="centerCrop" /> <!-- Optional: Makes image fit nicely -->
+
+                <TextView
+                    android:id="@+id/heartratetextview"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textColor="#d4a0ee"
+                    android:textSize="18sp"
+                    android:layout_marginStart="50dp"
+                    android:textStyle="bold"
+                    android:layout_gravity="start"
+                    android:layout_marginTop="40dp" />
+
+            </FrameLayout>
+
+            <!-- Explore More Button -->
+            <Button
+                android:id="@+id/trackyouractivityButton"
+                android:layout_width="250dp"
+                android:layout_height="47dp"
+                android:layout_marginStart="50dp"
+                android:backgroundTint="#95adfd"
+                android:text="Track Your Activity"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="40dp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Footer Section with Logos -->
+    <LinearLayout
+        android:id="@+id/footer_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:id="@+id/homelogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/homelogo" />
+
+        <ImageView
+            android:id="@+id/activitylogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/activitylogo" />
+
+        <ImageView
+            android:id="@+id/cameralogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/cameralogo" />
+
+        <ImageView
+            android:id="@+id/profilelogo"
+            android:layout_width="110dp"
+            android:layout_height="30dp"
+            android:src="@drawable/profilelogo" />
+    </LinearLayout>
+</LinearLayout>

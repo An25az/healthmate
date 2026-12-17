@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="16dp"
+    android:weightSum="1">
+
+    <!-- Header with back arrow and title -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="20dp"> <!-- Added margin for spacing -->
+
+        <ImageView
+            android:id="@+id/backarrow"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:clickable="true"
+            android:src="@drawable/backarrow"
+            android:layout_marginEnd="20dp" /> <!-- Spacing on the right of the back arrow -->
+
+        <TextView
+            android:id="@+id/latestactivityytextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:text="Latest Activity"
+            android:textAlignment="center"
+            android:textColor="#d4a0ee"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginEnd="20dp" /> <!-- Added spacing on the right of the title -->
+
+        <ImageView
+            android:id="@+id/dotimage"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/dots" />
+    </LinearLayout>
+
+    <!-- EditText for entering latest activity -->
+    <EditText
+        android:id="@+id/latestActivityEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter your latest activity"
+        android:inputType="text"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Save button -->
+    <Button
+        android:id="@+id/saveButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#95adfd"
+        android:text="Save Activity"
+        android:layout_marginTop="20dp" /> <!-- Added top margin for spacing -->
+
+</LinearLayout>

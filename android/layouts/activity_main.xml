@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#5cb9ff"
+    android:gravity="center"
+    android:paddingTop="100dp">
+
+    <!-- Logo ImageView -->
+
+    <!-- Get Started Button -->
+
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="350dp"
+        android:layout_height="400dp"
+        android:layout_marginBottom="150dp"
+        android:src="@drawable/logo" />
+
+    <Button
+        android:id="@+id/getStartedButton"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Get Started"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#5cb9ff"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>

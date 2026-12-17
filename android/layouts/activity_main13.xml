@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <!-- Goal Done ImageView -->
+    <ImageView
+        android:id="@+id/goaldoneImageView"
+        android:layout_width="382dp"
+        android:layout_height="408dp"
+        android:src="@drawable/goaldone"
+        android:layout_marginTop="16dp" />
+
+    <!-- Congratulations TextView -->
+    <TextView
+        android:id="@+id/congratstextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Congratulations"
+        android:textAlignment="center"
+        android:textColor="#d4a0ee"
+        android:textSize="25dp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp" />
+
+    <!-- Achievement Message TextView -->
+    <TextView
+        android:id="@+id/exptextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="You Have achieved Your Goals for TodaY"
+        android:textAlignment="center"
+        android:textSize="25dp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp" />
+
+    <!-- Back to Home Button -->
+    <Button
+        android:id="@+id/backtohomeButton"
+        android:layout_width="187dp"
+        android:layout_height="47dp"
+        android:backgroundTint="#95adfd"
+        android:text="Back to Home"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>

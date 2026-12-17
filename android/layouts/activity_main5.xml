@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#FFFFFF"
+    android:padding="16dp"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".MainActivity5">
+
+    <!-- Logo ImageView -->
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="match_parent"
+        android:layout_height="333dp"
+        android:src="@drawable/intro1logo" />
+
+    <!-- Track Your Goal Text -->
+    <TextView
+        android:id="@+id/trackyourgoalextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:text="Track Your Goal"
+        android:textAlignment="center"
+        android:textColor="#b9b0fa"
+        android:textSize="25dp"
+        android:textStyle="bold" />
+
+    <!-- Introductory text -->
+    <TextView
+        android:id="@+id/intro1textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Don't worry if you have trouble determining\n
+your goals, HealthMate can help you\n
+determine your goals and track your goals"
+        android:textAlignment="center"
+        android:textColor="#ce99f0"
+        android:textSize="18dp" />
+
+    <!-- Skip Button Image -->
+    <ImageView
+        android:id="@+id/skip1image"
+        android:clickable="true"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginTop="50dp"
+        android:src="@drawable/skip1"
+        android:layout_gravity="end" />
+
+</LinearLayout>

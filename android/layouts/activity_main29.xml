@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <!-- LinearLayout to hold the images and buttons vertically -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF">
+
+        <!-- Top Layout with Back Arrow, Activity Tracker Title, and Dot Image -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/backarrow"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:clickable="true"
+                android:src="@drawable/backarrow" />
+
+            <TextView
+                android:id="@+id/todaytargettextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:text="Today Target"
+                android:textAlignment="center"
+                android:textColor="#d4a0ee"
+                android:textSize="25sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/dotimage"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/dots" />
+        </LinearLayout>
+
+        <!-- Display Target Data -->
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/todaytargetimage1"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/target1"
+                android:contentDescription="Today Target Image 1" />
+
+            <!-- Positioning the waterIntakeTextView on top of the image -->
+            <TextView
+                android:id="@+id/waterIntakeTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="18sp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginTop="100dp"
+                android:layout_marginStart="80dp"
+                android:textColor="#d4a0ee" />
+
+            <TextView
+                android:id="@+id/footStepsTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="18sp"
+                android:layout_alignParentStart="true"
+                android:layout_toEndOf="@id/waterIntakeTextView"
+                android:layout_marginStart="240dp"
+                android:layout_marginTop="100dp"
+                android:textColor="#d4a0ee" />
+
+        </RelativeLayout>
+
+
+        <!-- Second Today Target Image -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/todaytargetimage2"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/target2"
+                android:contentDescription="Today Target Image 2" />
+
+            <TextView
+                android:id="@+id/workoutTimeTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="18sp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginTop="100dp"
+                android:layout_marginStart="80dp"
+                android:textColor="#d4a0ee" />
+
+            <TextView
+                android:id="@+id/sleepTimeTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="18sp"
+                android:layout_alignParentStart="true"
+                android:layout_toEndOf="@id/workoutTimeTextView"
+                android:layout_marginStart="240dp"
+                android:layout_marginTop="100dp"
+                android:textColor="#d4a0ee" />
+
+        </RelativeLayout>
+
+        <!-- Third Today Target Image -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/todaytargetimage3"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/target3"
+                android:contentDescription="Today Target Image 3" />
+
+
+            <TextView
+                android:id="@+id/calorieIntakeTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="18sp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginTop="100dp"
+                android:layout_marginStart="80dp"
+                android:textColor="#d4a0ee" />
+
+            <TextView
+                android:id="@+id/totalMealsTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="18sp"
+                android:layout_alignParentStart="true"
+                android:layout_toEndOf="@id/calorieIntakeTextView"
+                android:layout_marginStart="240dp"
+                android:layout_marginTop="100dp"
+                android:textColor="#d4a0ee" />
+
+
+        </RelativeLayout>
+
+    </LinearLayout>
+</ScrollView>

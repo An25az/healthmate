@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <!-- Logo ImageView -->
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="350dp"
+        android:layout_height="320dp"
+        android:src="@drawable/logo"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Hello TextView -->
+    <TextView
+        android:id="@+id/hellotextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello,"
+        android:textAlignment="center"
+        android:textSize="25dp"
+        android:textStyle="bold" />
+
+    <!-- Name TextView -->
+    <TextView
+        android:id="@+id/nametextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SamiUllah"
+        android:textAlignment="center"
+        android:textColor="#d4a0ee"
+        android:textSize="25dp" />
+
+    <!-- All Set TextView -->
+    <TextView
+        android:id="@+id/allsettextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="You are all set now, let’s take you to your own Personalized Health Dashboard"
+        android:textAlignment="center"
+        android:textColor="#b7b0b1"
+        android:textSize="18dp"
+        android:layout_marginTop="20dp" />
+
+    <!-- Go to Home Button -->
+    <Button
+        android:id="@+id/gotohomeButton"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#95adfd"
+        android:text="Go to Home"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="60dp" />
+
+</LinearLayout>
